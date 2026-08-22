@@ -19,7 +19,7 @@ no counter get a gap naming the missing piece, not a fake zero.
 ```console
 $ devices-npu                 # is there one, and what is it
 $ devices-npu --every 0.5     # utilization where supported
-$ devices-npu --web :8080
+$ devices-npu web :8080
 ```
 
 MIT — see [LICENSE](LICENSE).
