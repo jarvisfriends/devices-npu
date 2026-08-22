@@ -10,7 +10,7 @@ import (
 	"runtime"
 	"sync"
 
-	devices "github.com/jarvisfriends/devices-common"
+	"github.com/jarvisfriends/devices-common/devices"
 )
 
 type busyState struct{ _ sync.Mutex }

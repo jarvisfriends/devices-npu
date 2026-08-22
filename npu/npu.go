@@ -23,7 +23,7 @@ import (
 	"strings"
 	"time"
 
-	devices "github.com/jarvisfriends/devices-common"
+	"github.com/jarvisfriends/devices-common/devices"
 )
 
 // Collector implements devices.Collector for the npu category.

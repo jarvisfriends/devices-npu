@@ -12,7 +12,7 @@ import (
 	"github.com/jarvisfriends/devices-common/cli"
 	"github.com/jarvisfriends/devices-common/tui"
 
-	npu "github.com/jarvisfriends/devices-npu"
+	"github.com/jarvisfriends/devices-npu/npu"
 )
 
 // version is stamped by goreleaser via -ldflags "-X main.version=...".

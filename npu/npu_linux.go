@@ -16,7 +16,7 @@ import (
 
 	"github.com/jaypipes/ghw"
 
-	devices "github.com/jarvisfriends/devices-common"
+	"github.com/jarvisfriends/devices-common/devices"
 )
 
 // busyState remembers the previous cumulative busy-time sample per accel

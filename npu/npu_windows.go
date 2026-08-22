@@ -15,7 +15,7 @@ import (
 
 	"github.com/yusufpapurcu/wmi"
 
-	devices "github.com/jarvisfriends/devices-common"
+	"github.com/jarvisfriends/devices-common/devices"
 )
 
 // busyState is unused on Windows (typeperf does its own rate math), but the
