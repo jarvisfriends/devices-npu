@@ -3,7 +3,7 @@ module github.com/jarvisfriends/devices-npu
 go 1.27
 
 require (
-	github.com/jarvisfriends/devices-common v0.3.0
+	github.com/jarvisfriends/devices-common v0.3.1
 	github.com/jaypipes/ghw v0.25.0
 	github.com/yusufpapurcu/wmi v1.2.4
 )
